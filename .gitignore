@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local artifacts that the scripts may produce when run on a collector
+sentinelone_configurator.html
+/tmp/
+*.log
